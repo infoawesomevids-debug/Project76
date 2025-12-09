@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet the Team - Project 76</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Open Sans', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Montserrat', sans-serif; }
+        
+        .hero-bg {
+            background: linear-gradient(rgba(17, 24, 39, 0.9), rgba(17, 24, 39, 0.95)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        @keyframes fadeInUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="bg-white shadow-md fixed w-full z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex-shrink-0 flex items-center transition transform hover:scale-105">
+                        <img src="https://i.ibb.co/Q7T79yWP/Add-a-heading-1-removebg-preview.png" alt="Project 76 Logo" class="h-16 w-auto">
+                    </a>
+                </div>
+                
+                <div class="flex items-center">
+                    <a href="index.html" class="group flex items-center gap-2 text-blue-900 font-bold hover:text-red-600 transition duration-300">
+                        <i class="fas fa-arrow-left transform group-hover:-translate-x-1 transition"></i>
+                        <span>Back to Home</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER SECTION -->
+    <header class="hero-bg pt-32 pb-20 text-white text-center">
+        <div class="max-w-4xl mx-auto px-4 fade-in-up">
+            <h1 class="text-4xl md:text-6xl font-black mb-4">THE VISIONARIES</h1>
+            <div class="h-1 w-24 bg-red-600 mx-auto rounded mb-6"></div>
+            <p class="text-xl text-gray-300">Meet the dedicated professionals driving the digital change across South Africa.</p>
+        </div>
+    </header>
+
+    <!-- BIOGRAPHY WALL -->
+    <main class="max-w-6xl mx-auto px-4 py-16 space-y-24">
+
+        <!-- MEMBER 1: SOULIST DE BLAC -->
+        <section id="soulist" class="flex flex-col md:flex-row gap-12 items-center fade-in-up">
+            <div class="w-full md:w-1/3 relative group">
+                <div class="absolute inset-0 bg-red-600 rounded-2xl transform translate-x-3 translate-y-3 group-hover:translate-x-2 group-hover:translate-y-2 transition"></div>
+                <div class="relative h-96 w-full rounded-2xl overflow-hidden shadow-xl bg-gray-200">
+                    <img src="https://i.ibb.co/rfK4jwNf/FB-IMG-1687192833559.jpg" alt="Soulist De Blac" class="w-full h-full object-cover object-top">
+                </div>
+            </div>
+            <div class="w-full md:w-2/3">
+                <h2 class="text-4xl font-black text-blue-900 mb-2">Soulist De Blac</h2>
+                <h3 class="text-xl font-bold text-red-600 mb-6 uppercase tracking-wider">National Project Director</h3>
+                <div class="prose text-gray-600 leading-relaxed text-lg space-y-4">
+                    <p>As the National Project Director, Soulist De Blac stands at the helm of Project 76, bringing a fierce passion for youth development and strategic leadership. With a background rooted in community activism and business management, Soulist envisioned a platform where the legacy of the past could actively fuel the future.</p>
+                    <p>Responsible for the overarching strategy, partner compliance, and national delivery of the initiative, Soulist ensures that every workshop, every mentorship session, and every final film adheres to the highest standards of excellence.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MEMBER 2: INEZILE HLOPHE -->
+        <section id="inezile" class="flex flex-col md:flex-row-reverse gap-12 items-center fade-in-up">
+            <div class="w-full md:w-1/3 relative group">
+                <div class="absolute inset-0 bg-blue-900 rounded-2xl transform -translate-x-3 translate-y-3 group-hover:-translate-x-2 group-hover:translate-y-2 transition"></div>
+                <div class="relative h-96 w-full rounded-2xl overflow-hidden shadow-xl bg-gray-200">
+                    <img src="https://i.ibb.co/TM5QNY5V/Inezile.jpg" alt="Inezile Hlophe" class="w-full h-full object-cover object-top">
+                </div>
+            </div>
+            <div class="w-full md:w-2/3 text-left md:text-right">
+                <h2 class="text-4xl font-black text-blue-900 mb-2">Inezile Hlophe</h2>
+                <h3 class="text-xl font-bold text-red-600 mb-6 uppercase tracking-wider">Head Curator, Story & Script Mentor</h3>
+                <div class="prose text-gray-600 leading-relaxed text-lg space-y-4">
+                    <p>Inezile Hlophe is the narrative soul of Project 76. As Head Curator, she is responsible for guiding students through the delicate process of turning raw ideas into compelling screenplays. With deep expertise in journalism and creative writing, Inezile teaches participants that a great film starts on the page.</p>
+                    <p>Her role extends beyond simple formatting; she mentors the youth on critical thinking, helping them research complex societal issues and weave them into stories that resonate emotionally.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MEMBER 3: SIHLE CHILIZA -->
+        <section id="sihle" class="flex flex-col md:flex-row gap-12 items-center fade-in-up">
+            <div class="w-full md:w-1/3 relative group">
+                <div class="absolute inset-0 bg-red-600 rounded-2xl transform translate-x-3 translate-y-3 group-hover:translate-x-2 group-hover:translate-y-2 transition"></div>
+                <div class="relative h-96 w-full rounded-2xl overflow-hidden shadow-xl bg-gray-200">
+                    <img src="https://i.ibb.co/m5szWMxb/Sihle.jpg" alt="Sihle Chiliza" class="w-full h-full object-cover object-top">
+                </div>
+            </div>
+            <div class="w-full md:w-2/3">
+                <h2 class="text-4xl font-black text-blue-900 mb-2">Sihle Chiliza</h2>
+                <h3 class="text-xl font-bold text-red-600 mb-6 uppercase tracking-wider">Production & Creativity Mentor</h3>
+                <div class="prose text-gray-600 leading-relaxed text-lg space-y-4">
+                    <p>Bridging the gap between the script and the screen, Sihle Chiliza serves as the Production and Creativity Mentor. With a background in theatre production and direction, Sihle brings a disciplined, artistic eye to the mobile filmmaking process.</p>
+                    <p>He works directly with student teams on visual composition, directing actors, and managing the creative chaos of a film set. His mentorship focuses on unlocking the unique artistic voice of each student.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MEMBER 4: SIFUNDO NZUZA -->
+        <section id="sifundo" class="flex flex-col md:flex-row-reverse gap-12 items-center fade-in-up">
+            <div class="w-full md:w-1/3 relative group">
+                <div class="absolute inset-0 bg-blue-900 rounded-2xl transform -translate-x-3 translate-y-3 group-hover:-translate-x-2 group-hover:translate-y-2 transition"></div>
+                <div class="relative h-96 w-full rounded-2xl overflow-hidden shadow-xl bg-gray-200">
+                    <img src="https://i.ibb.co/4bcXtYN/Sifundo.jpg" alt="Sifundo Nzuza" class="w-full h-full object-cover object-top">
+                </div>
+            </div>
+            <div class="w-full md:w-2/3 text-left md:text-right">
+                <h2 class="text-4xl font-black text-blue-900 mb-2">Sifundo Nzuza</h2>
+                <h3 class="text-xl font-bold text-red-600 mb-6 uppercase tracking-wider">Ideation & Logistic Mentor</h3>
+                <div class="prose text-gray-600 leading-relaxed text-lg space-y-4">
+                    <p>Great art requires great organization, and Sifundo Nzuza is the mastermind behind the operations. As the Ideation and Logistic Mentor, Sifundo ensures that the ambitious ideas of the youth are grounded in reality and executed flawlessly.</p>
+                    <p>His role involves teaching students the crucial "invisible" skills of the industry: scheduling, location scouting, equipment management, and team coordination. Sifundo transforms enthusiastic students into professional producers.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h3 class="font-black text-2xl tracking-tighter mb-4">PROJECT <span class="text-red-600">76</span></h3>
+            <p class="text-gray-500 text-sm mb-6">&copy; 2025 Project 76. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SCROLL ANIMATION -->
+    <script>
+        const observerOptions = { root: null, rootMargin: '0px', threshold: 0.1 };
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-up').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.8s ease-out, transform 0.8s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
